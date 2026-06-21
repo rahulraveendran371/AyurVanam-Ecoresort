@@ -1,0 +1,49 @@
+  
+        /* Basic Custom Styles (Simple for beginners to understand) */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+            color: #333333;
+        }
+
+        /* Simple Green Theme Colors */
+        .my-green-bg {
+            background-color: #1b4332; /* Dark Eco Green */
+        }
+
+        .my-green-text {
+            color: #1b4332;
+        }
+
+        .my-light-green {
+            background-color: #2d6a4f;
+        }
+
+        /* Hero Image Background Styling */
+        .hero-banner {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                              url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=1200');
+            background-size: cover;
+            background-position: center;
+            height: 500px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Styling the room images to make them equal in size */
+        .room-image {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        /* Simple Card Hover Effect */
+        .room-card {
+            transition: 0.3s;
+        }
+        .room-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+        }
+    
